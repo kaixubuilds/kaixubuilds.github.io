@@ -37,7 +37,7 @@
       min-height: 100vh;
       display: flex;
       flex-direction: column;
-      padding: 1.8rem 2.6rem 1.6rem;
+      padding: 1.4rem 2.6rem 1rem;
       max-width: 1100px;
       margin: 0 auto;
     }
@@ -67,10 +67,8 @@
 
     /* grid */
     .grid {
-      flex: 1;
       display: grid;
-      grid-template-columns: 1fr 1.25fr;
-      align-items: start;
+      grid-template-columns: 1fr 1.3fr;
       gap: 1.3rem;
       padding-top: 1.3rem;
     }
@@ -81,6 +79,9 @@
       gap: 1rem;
       min-width: 0;
     }
+
+    /* last card in each column stretches so the bottoms line up */
+    .col > .card:last-child { flex: 1; }
 
     /* cards */
     .card {
@@ -104,6 +105,7 @@
       font-size: 1rem;
       line-height: 1.7;
       color: var(--muted);
+      text-wrap: pretty;
     }
 
     p + p { margin-top: 0.4rem; }
@@ -286,7 +288,7 @@
         <div class="lbl">About</div>
         <div class="about-row">
           <img src="pfp.jpg" alt="Kai Xu" class="pfp">
-          <p>I'm a third-year PhD student at New York University advised by <a href="https://hhexiy.ai/" target="_blank" rel="noopener">He He</a>. I study LLM training dynamics and continual learning, and develop controlled evaluations of LLM and multimodal model behavior to guide more principled method development.</p>
+          <p>I'm a third-year PhD student at New York University advised by <a href="https://hhexiy.ai/" target="_blank" rel="noopener">He He</a>. I study LLM training dynamics and continual learning, and design controlled evaluations of LLM and multimodal model behavior to guide principled method development.</p>
           <p>I'm looking for research internships for summer 2027.</p>
         </div>
         <div class="about-links">
