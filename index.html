@@ -110,6 +110,8 @@
 
     p + p { margin-top: 0.4rem; }
 
+    .about-row strong { font-weight: 500; color: #0e1e2c; }
+
     a {
       color: var(--accent);
       text-decoration: none;
@@ -134,7 +136,7 @@
     /* inline links below about */
     .about-links {
       display: flex;
-      gap: 0.5rem;
+      gap: 0.35rem;
       flex-wrap: wrap;
       margin-top: 0.7rem;
     }
@@ -175,11 +177,10 @@
     /* pills */
     .pill {
       display: inline-block;
-      padding: 0.28rem 0.85rem;
+      padding: 0.28rem 0.55rem;
       border: 1px solid rgba(26, 106, 138, 0.28);
       border-radius: 99px;
-      font-size: 0.875rem;
-      letter-spacing: 0.04em;
+      font-size: 0.8125rem;
       color: var(--accent);
       background: rgba(255, 252, 248, 0.55);
       backdrop-filter: blur(4px);
@@ -288,11 +289,13 @@
         <div class="lbl">About</div>
         <div class="about-row">
           <img src="pfp.jpg" alt="Kai Xu" class="pfp">
-          <p>I'm a third-year PhD student at New York University advised by <a href="https://hhexiy.ai/" target="_blank" rel="noopener">He He</a>. I study LLM training dynamics and continual learning, and design controlled evaluations of LLM and multimodal model behavior to guide principled method development.</p>
-          <p>I'm looking for research internships for summer 2027.</p>
+          <p>I'm a third-year computer science PhD student at New York University advised by <a href="https://hhexiy.ai/" target="_blank" rel="noopener">He He</a>. I study LLM training dynamics and continual learning, and design controlled evaluations of LLM and multimodal model behavior to guide principled method development.</p>
+          <p><strong>I'm looking for research internships for summer 2027.</strong></p>
         </div>
         <div class="about-links">
           <a href="https://scholar.google.com/citations?user=KLJyAMEAAAAJ&hl=en" class="pill" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://github.com/kaixubuilds" class="pill" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com/in/kyx"  class="pill" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://x.com/itskaixu"      class="pill" target="_blank" rel="noopener">Twitter</a>
           <a href="mailto:kai.xu@nyu.edu"        class="pill">Email</a>
         </div>
